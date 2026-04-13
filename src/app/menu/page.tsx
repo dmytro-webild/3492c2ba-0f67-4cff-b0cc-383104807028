@@ -57,11 +57,11 @@ export default function FullMenuPage() {
           <FooterCard
             logoText="Mr. Bagel Gorham"
             socialLinks={[
-              { icon: Instagram, href: "#", ariaLabel: "Instagram" },
-              { icon: Facebook, href: "#", ariaLabel: "Facebook" },
-              { icon: MapPin, href: "#", ariaLabel: "Location" }
+              { icon: Instagram, href: "https://www.instagram.com/gorhammisterbagel/", ariaLabel: "Instagram" },
+              { icon: Facebook, href: "https://www.facebook.com/MrBagelGorham/", ariaLabel: "Facebook" },
+              { icon: MapPin, href: "#", ariaLabel: "13 New Portland Rd, Gorham, ME 04038" }
             ]}
-            copyrightText="© 2025 Mr. Bagel Gorham. All rights reserved."
+            copyrightText="© 2025 Mr. Bagel Gorham. All rights reserved. 13 New Portland Rd, Gorham, ME 04038."
           />
         </div>
       </ReactLenis>
