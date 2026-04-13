@@ -8,7 +8,7 @@ import HeroSplitDualMedia from '@/components/sections/hero/HeroSplitDualMedia';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
 import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
-import { Coffee, MapPin, Quote } from "lucide-react";
+import { Coffee, MapPin, Quote, Phone } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -46,6 +46,7 @@ export default function LandingPage() {
       tag="Since 2012 - Serving Gorham with Love"
       buttons={[
         { text: "View Full Menu", href: "/menu" },
+        { text: "Call Now", href: "tel:+12078392808" }
       ]}
       mediaItems={[
         { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CJ0t0AzWEA1zu6ou9EvdZJLTtm/uploaded-1776093445959-rw6mue2h.png", imageAlt: "Fresh artisan bagel sandwich" },
@@ -103,6 +104,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       background={{ variant: "radial-gradient" }}
       text="Call us at (207) 839-2802 to place your order or inquire about catering. We're ready to serve your breakfast needs!"
+      buttons={[{ text: "Call Now", href: "tel:+12078392808" }]}
     />
   </div>
 
