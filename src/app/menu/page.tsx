@@ -46,7 +46,6 @@ export default function FullMenuPage() {
             products={[
               { id: "1", name: "Signature Bagel Sandwich", price: "", imageSrc: "" },
               { id: "2", name: "Breakfast Wrap", price: "", imageSrc: "" },
-              { id: "3", name: "Spanish Omelet Plate", price: "", imageSrc: "" },
               { id: "4", name: "Plain Bagel", price: "", imageSrc: "" },
               { id: "5", name: "Everything Bagel", price: "", imageSrc: "" },
               { id: "6", name: "Egg & Cheese Sandwich", price: "", imageSrc: "" },
