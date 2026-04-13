@@ -2,8 +2,8 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
-import FooterCard from '@/components/sections/footer/FooterCard';
+import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
+import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import FeatureCardSeven from '@/components/sections/feature/FeatureCardSeven';
 import { Instagram, Facebook, MapPin } from "lucide-react";
 
@@ -23,7 +23,7 @@ export default function FullMenuPage() {
     >
       <ReactLenis root>
         <div id="nav" data-section="nav">
-          <NavbarStyleCentered
+          <NavbarStyleFullscreen
             navItems={[
               { name: "Home", id: "/" },
               { name: "Full Menu", id: "/menu" },
@@ -39,6 +39,7 @@ export default function FullMenuPage() {
                 description="Scratch-made breakfast, lunch, and pastry selections prepared daily."
                 textboxLayout="default"
                 animationType="blur-reveal"
+                useInvertedBackground={false}
                 features={[
                     { title: "Bagels", description: "Freshly baked bagels available in singles, half-dozens, and dozens, including cream cheese options." },
                     { title: "Beverages", description: "Coffee, tea, Pepsi products, milk, and RedBull to refresh your day." },
@@ -50,12 +51,14 @@ export default function FullMenuPage() {
         </div>
 
         <div id="footer" data-section="footer">
-          <FooterCard
+          <FooterBaseReveal
             logoText="Mr. Bagel Gorham"
-            socialLinks={[
-              { icon: Instagram, href: "#", ariaLabel: "Instagram" },
-              { icon: Facebook, href: "#", ariaLabel: "Facebook" },
-              { icon: MapPin, href: "#", ariaLabel: "Location" }
+            columns={[
+              { title: "Socials", items: [
+                { label: "Instagram", href: "#" },
+                { label: "Facebook", href: "#" },
+                { label: "Location", href: "#" }
+              ]}
             ]}
             copyrightText="© 2025 Mr. Bagel Gorham. All rights reserved."
           />
