@@ -3,7 +3,6 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
-import ProductCardOne from '@/components/sections/product/ProductCardOne';
 import FooterCard from '@/components/sections/footer/FooterCard';
 import { Instagram, Facebook, MapPin } from "lucide-react";
 
@@ -32,32 +31,6 @@ export default function FullMenuPage() {
               { name: "Contact", id: "/#contact" },
             ]}
             brandName="Mr. Bagel"
-          />
-        </div>
-
-        <div id="menu" data-section="menu">
-          <ProductCardOne
-            animationType="slide-up"
-            textboxLayout="default"
-            gridVariant="three-columns-all-equal-width"
-            title="Our Full Menu"
-            description="Fresh, local ingredients prepared daily. Prices are omitted for your convenience."
-            useInvertedBackground={false}
-            products={[
-              { id: "m1", name: "Signature Bagel Sandwich", price: "", imageSrc: "" },
-              { id: "m2", name: "Breakfast Wrap", price: "", imageSrc: "" },
-              { id: "m3", name: "Plain Bagel", price: "", imageSrc: "" },
-              { id: "m4", name: "Everything Bagel", price: "", imageSrc: "" },
-              { id: "m5", name: "Egg & Cheese Sandwich", price: "", imageSrc: "" },
-              { id: "m6", name: "Assorted Pastries", price: "", imageSrc: "" },
-              { id: "m7", name: "Coffee & Beverages", price: "", imageSrc: "" },
-              { id: "m8", name: "Breakfast Sides", price: "", imageSrc: "" },
-              { id: "m9", name: "French Toast", price: "", imageSrc: "" },
-              { id: "m10", name: "Pancakes", price: "", imageSrc: "" },
-              { id: "m11", name: "Breakfast Plates", price: "", imageSrc: "" },
-              { id: "m12", name: "Bagels", price: "", imageSrc: "" },
-              { id: "m13", name: "Merch", price: "", imageSrc: "" }
-            ]}
           />
         </div>
 
