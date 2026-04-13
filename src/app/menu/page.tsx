@@ -40,6 +40,7 @@ export default function FullMenuPage() {
                 textboxLayout="default"
                 animationType="slide-up"
                 useInvertedBackground={false}
+                buttons={[{ text: "Call Now", href: "tel:+12078392808" }]}
                 plans={[
                     { id: "lunch", badge: "Lunch", price: "$4.95 - $11.50", subtitle: "Lunch Specials", features: ["Hamburger $8.50", "Grilled Cheese $4.95", "BLT $6.95", "Chicken/Steak Bomb $11.50", "Wraps $8.95-$11.50", "Cobb Salad $10.50", "Garden Salad $7.95", "Caesar Salad $7.95", "Chef Salad $10.50", "Add Chicken +$2.00"] },
                     { id: "merch", badge: "Merch", price: "$15.53", subtitle: "Gear & Goods", features: ["MUG CLUB 20oz Mug"] },
