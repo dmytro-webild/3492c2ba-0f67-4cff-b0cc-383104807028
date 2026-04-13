@@ -106,6 +106,7 @@ export default function LandingPage() {
       text="Call us at (207) 839-2802 to place your order or inquire about catering. We're ready to serve your breakfast needs!"
       buttons={[
         { text: "Call Now: (207) 839-2802", href: "tel:2078392802" },
+        { text: "Contact Us", href: "#contact" },
       ]}
     />
   </div>
