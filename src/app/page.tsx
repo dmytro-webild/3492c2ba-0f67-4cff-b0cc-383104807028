@@ -80,9 +80,21 @@ export default function LandingPage() {
       title="Loved by Gorham Locals"
       description="See why we're considered the best local breakfast gem in town."
       testimonials={[
-        { id: "1", name: "Alex P.", handle: "@alexp", testimonial: "The best bagels in Gorham, hands down. The staff is so friendly and everything is always super fresh.", rating: 5, icon: Quote },
-        { id: "2", name: "Sarah J.", handle: "@sarahj", testimonial: "I never start my morning without a coffee and a wrap here. Consistently great service and delicious food.", rating: 5, icon: Quote },
-        { id: "3", name: "Mike R.", handle: "@miker", testimonial: "The portions are huge and the quality is unmatched. My go-to breakfast spot on weekends.", rating: 5, icon: Quote }
+        { id: "1", name: "Alex P.", handle: "@alexp", testimonial: "The best bagels in Gorham, hands down.", rating: 5, icon: Quote },
+        { id: "2", name: "Sarah J.", handle: "@sarahj", testimonial: "Consistently great service and delicious food.", rating: 5, icon: Quote },
+        { id: "3", name: "Mike R.", handle: "@miker", testimonial: "The portions are huge and the quality is unmatched.", rating: 5, icon: Quote },
+        { id: "4", name: "Tom B.", handle: "@tomb", testimonial: "Great atmosphere and even better bagels!", rating: 5, icon: Quote },
+        { id: "5", name: "Linda W.", handle: "@lindaw", testimonial: "Perfect morning ritual.", rating: 5, icon: Quote },
+        { id: "6", name: "James K.", handle: "@jamesk", testimonial: "Always fresh, always warm.", rating: 5, icon: Quote },
+        { id: "7", name: "Elena G.", handle: "@elenag", testimonial: "Super friendly local spot!", rating: 5, icon: Quote },
+        { id: "8", name: "David F.", handle: "@davidf", testimonial: "The wraps are to die for.", rating: 5, icon: Quote },
+        { id: "9", name: "Karen S.", handle: "@karens", testimonial: "My favorite place for a lazy weekend breakfast.", rating: 5, icon: Quote },
+        { id: "10", name: "Brian H.", handle: "@brianh", testimonial: "Exceptional service every time.", rating: 5, icon: Quote },
+        { id: "11", name: "Rachel L.", handle: "@rachell", testimonial: "Everything is always cooked fresh.", rating: 5, icon: Quote },
+        { id: "12", name: "Steve M.", handle: "@stevem", testimonial: "Just what Gorham needed.", rating: 5, icon: Quote },
+        { id: "13", name: "Diane C.", handle: "@dianec", testimonial: "Highly recommended for everyone.", rating: 5, icon: Quote },
+        { id: "14", name: "Chris V.", handle: "@chrisv", testimonial: "Really nice spot to relax.", rating: 5, icon: Quote },
+        { id: "15", name: "Susan B.", handle: "@susanb", testimonial: "Truly the best in town.", rating: 5, icon: Quote }
       ]}
     />
   </div>
