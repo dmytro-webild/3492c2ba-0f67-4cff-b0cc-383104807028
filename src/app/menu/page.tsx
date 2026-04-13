@@ -27,7 +27,7 @@ export default function FullMenuPage() {
             navItems={[
               { name: "Home", id: "/" },
               { name: "Full Menu", id: "/menu" },
-              { name: "Contact", id: "/#contact" },
+              { name: "Contact", id: "/contact" },
             ]}
             brandName="Mr. Bagel"
           />
