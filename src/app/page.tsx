@@ -75,7 +75,7 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-indian-dosa-assortment_23-2149086037.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-indian-dosa-assortment_23-2149086037.jpg?_wi=1",
           imageAlt: "Fresh artisan bagel sandwich",
         },
         {
@@ -91,7 +91,7 @@ export default function LandingPage() {
           imageAlt: "Flat lay delicious breakfast meal assortment",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-delicious-tiramisu-cafe_1303-25273.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-delicious-tiramisu-cafe_1303-25273.jpg?_wi=1",
           imageAlt: "Mr. Bagel shop atmosphere",
         },
       ]}
@@ -125,19 +125,19 @@ export default function LandingPage() {
           id: "1",
           name: "Breakfast Burrito",
           price: "$11.64",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-grilled-chicken-wrap_123827-36140.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-grilled-chicken-wrap_123827-36140.jpg?_wi=1",
         },
         {
           id: "2",
           name: "Classic Breakfast Sandwich",
           price: "$4.04",
-          imageSrc: "http://img.b2bpic.net/free-photo/sweet-loaf-platter_114579-87734.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/sweet-loaf-platter_114579-87734.jpg?_wi=1",
         },
         {
           id: "3",
           name: "Western Omelette",
           price: "$11.13",
-          imageSrc: "http://img.b2bpic.net/free-photo/spanich-omelet-plate_74190-5956.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/spanich-omelet-plate_74190-5956.jpg?_wi=1",
         },
         {
           id: "4",
@@ -176,7 +176,7 @@ export default function LandingPage() {
           quote: "Nancy remembers you by name no matter how many times you come in! They are an amazing group of women who really care about their community!",
           tag: "Delicious",
           avatarSrc: "http://img.b2bpic.net/free-photo/woman-having-virtual-date_23-2149307212.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-indian-dosa-assortment_23-2149086037.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-indian-dosa-assortment_23-2149086037.jpg?_wi=2",
           imageAlt: "smiling customer portrait casual",
         },
         {
@@ -187,7 +187,7 @@ export default function LandingPage() {
           quote: "I am a regular at the Gorham location simply because of the staff and the great energy with a smile I am greeted with each and every time.",
           tag: "Great Service",
           avatarSrc: "http://img.b2bpic.net/free-photo/fashionable-handsome-male-student-with-thick-beard-sitting-wooden-table-with-mug-drinking-coffee-having-happy-cheerful-face-expression_273609-1763.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-delicious-tiramisu-cafe_1303-25273.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-delicious-tiramisu-cafe_1303-25273.jpg?_wi=2",
           imageAlt: "smiling customer portrait casual",
         },
         {
@@ -198,7 +198,7 @@ export default function LandingPage() {
           quote: "If you’re visiting Portland and want a delicious authentic breakfast, not a touristy microwaved one, this is your spot!!",
           tag: "Authentic",
           avatarSrc: "http://img.b2bpic.net/free-photo/stylist-with-brushes-looking-camera_23-2147783941.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-grilled-chicken-wrap_123827-36140.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-grilled-chicken-wrap_123827-36140.jpg?_wi=2",
           imageAlt: "smiling customer portrait casual",
         },
         {
@@ -209,7 +209,7 @@ export default function LandingPage() {
           quote: "LOVE the new coffee and layout. Breakfast burrito was phenomenal. Great place to meet with friends.",
           tag: "Quality",
           avatarSrc: "http://img.b2bpic.net/free-photo/outdoor-portrait-positive-african-american-with-afro-hairstyle-waving-smiling-while-walking-street-wearing-trendy-outfit-headphones-neck_176420-19795.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/sweet-loaf-platter_114579-87734.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/sweet-loaf-platter_114579-87734.jpg?_wi=2",
           imageAlt: "smiling customer portrait casual",
         },
         {
@@ -220,7 +220,7 @@ export default function LandingPage() {
           quote: "Great food and great people. Heather remembered my name and chatted with me like I was still a regular.",
           tag: "Friendly",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-brunette-woman-drinks-morning-coffee-cafe_613910-12094.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/spanich-omelet-plate_74190-5956.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/spanich-omelet-plate_74190-5956.jpg?_wi=2",
           imageAlt: "smiling customer portrait casual",
         },
       ]}
