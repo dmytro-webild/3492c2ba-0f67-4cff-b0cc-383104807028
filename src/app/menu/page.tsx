@@ -60,6 +60,7 @@ export default function FullMenuPage() {
               { icon: MapPin, href: "#", ariaLabel: "13 New Portland Rd, Gorham, ME 04038" }
             ]}
             copyrightText="© 2025 Mr. Bagel Gorham. All rights reserved. 13 New Portland Rd, Gorham, ME 04038."
+            copyrightTextClassName="text-black"
           />
         </div>
       </ReactLenis>
